@@ -1,1 +1,1 @@
-![pw04ast](./pw04ast.png)
+![pw04ast](./pw04astWhite.png)
